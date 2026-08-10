@@ -1,27 +1,93 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
 body{
     display:flex;
     justify-content:center;
     align-items:center;
     height:100vh;
-    background: palevioletred;
-    font-family:Arial;
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
 }
 
+/* Main Box */
 .box{
+    width:430px;
+    padding:35px;
+    border-radius:25px;
     text-align:center;
-    background:white;
-    padding:30px;
-    border-radius:10px;
-    box-shadow:0 0 10px gray;
+    background:#101827;
+    border:3px solid transparent;
+    background-image:
+        linear-gradient(#101827,#101827),
+        linear-gradient(135deg,#00f5ff,#00ff95,#00f5ff);
+    background-origin:border-box;
+    background-clip:padding-box,border-box;
+    box-shadow:0 15px 40px rgba(0,0,0,.4);
 }
 
-h1{
-    font-size:50px;
+/* Heading */
+.box h2{
+    color:#ffffff;
+    font-size:34px;
+    margin-bottom:30px;
+    letter-spacing:2px;
 }
 
+/* Timer */
+#time{
+    width:230px;
+    height:230px;
+    margin:auto;
+    margin-bottom:35px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:40px;
+    font-weight:bold;
+    color:#00ffee;
+    border:6px solid #00ffee;
+    background:#182235;
+    box-shadow:
+        0 0 25px #00ffee,
+        inset 0 0 25px rgba(0,255,238,.5);
+}
+
+/* Buttons */
 button{
-    padding:10px 20px;
-    margin:5px;
+    width:105px;
+    padding:12px;
+    margin:8px;
+    border:none;
+    border-radius:12px;
+    color:white;
     font-size:16px;
+    font-weight:bold;
     cursor:pointer;
+    transition:.35s;
 }
+
+button:nth-child(3){
+    background:#94cbab;
+    color: #0f2027;
+}
+
+button:nth-child(4){
+    background:#fec6d1;
+    color:#0f2027;
+}
+
+button:nth-child(5){
+    background:#8895ad;
+    color: #0f2027;
+}
+
+button:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 18px rgba(163, 63, 63, 0.5);
+}
+
