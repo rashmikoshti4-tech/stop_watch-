@@ -19,8 +19,3 @@ A clean, centered countdown/stopwatch timer interface built with **HTML**, **CSS
 
 1. Make sure `index.html`, `style.css`, and `script.js` are in the same folder.
 2. Double-click `index.html` to open it in your browser Or  run it with VS Code **Live Server**.
-
-
-
-
-- Open `index.html` in any browser, or run it with VS Code **Live Server**.
